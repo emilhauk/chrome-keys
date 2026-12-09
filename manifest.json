@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Keys",
+  "version": "0.1.0",
+  "description": "Next/previous tab commands for vertical tabs.",
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "prev-tab": {
+      "suggested_key": { "default": "Alt+Shift+Up" },
+      "description": "Previous tab (up)"
+    },
+    "next-tab": {
+      "suggested_key": { "default": "Alt+Shift+Down" },
+      "description": "Next tab (down)"
+    }
+  }
+}
